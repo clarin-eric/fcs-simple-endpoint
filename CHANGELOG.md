@@ -14,6 +14,7 @@ Breaking change for migration to `jakarta`. Moves minimum Java version to Java 1
   - Bump `org.slf4j` to `2.0.20`
   - Bump `org.bouncycastle:bcprov-jdk18on` to `1.87`
   - Bump `com.auth0:java-jwt` to `4.6.2`, `com.auth0:jwks-rsa` to `0.24.2`
+  - Bump all maven plugin dependencies
 
 # [2.1.1](https://github.com/clarin-eric/fcs-simple-endpoint/releases/tag/FCSSimpleEndpoint-2.1.1) - 2026-09-04
 
