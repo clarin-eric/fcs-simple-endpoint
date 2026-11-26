@@ -1,5 +1,20 @@
 # Changelog
 
+# [3.0.0](https://github.com/clarin-eric/fcs-simple-endpoint/releases/tag/FCSSimpleEndpoint-3.0.0) - 2026-11-26
+
+Breaking change for migration to `jakarta`. Moves minimum Java version to Java 11.
+
+- Changes:
+  - **Breaking**: Move `javax` servlet imports to `jakarta`
+  - **Breaking**: Set Java 11 for `release` in `maven-compiler-plugin` (drop `source`/`target`)
+
+- Dependencies:
+  - **Breaking**: Bump `eu.clarin.sru:sru-server` to `2.0.0`
+  - Bump `eu.clarin.sru.fcs:fcs-ql` to `3.1.1`
+  - Bump `org.slf4j` to `2.0.20`
+  - Bump `org.bouncycastle:bcprov-jdk18on` to `1.87`
+  - Bump `com.auth0:java-jwt` to `4.6.2`, `com.auth0:jwks-rsa` to `0.24.2`
+
 # [2.1.1](https://github.com/clarin-eric/fcs-simple-endpoint/releases/tag/FCSSimpleEndpoint-2.1.1) - 2026-09-04
 
 - Bug Fixes:
